@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://debarpanbachar132.github.io/al-folio/sitemap.xml
