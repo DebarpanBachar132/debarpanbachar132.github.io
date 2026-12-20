@@ -8,9 +8,9 @@ profile:
   align: right
   #image: prof_pic.jpg
   image_circular: false
-  more_info: >
+  /*more_info: >
     <p>Dept. of EEE, RUET</p>
-    <p>Rajshahi, Bangladesh</p>
+    <p>Rajshahi, Bangladesh</p>*/
 
 selected_papers: false
 social: true
