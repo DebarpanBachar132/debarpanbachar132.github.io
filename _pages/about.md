@@ -20,9 +20,9 @@ announcements:
   scrollable: true
   limit: 5
 ---
-<div style="float: right; width: 32%; min-width: 220px; margin: 0 0 18px 24px; text-align: center;">
-  <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Debarpan Bachar" style="width: 100%; border-radius: 18px; border: 3px solid rgba(255, 255, 255, 0.9); box-shadow: 0 14px 32px rgba(27, 67, 50, 0.18);">
-  <div style="margin-top: 8px; font-size: 0.9rem; opacity: 0.85;">
+<div class="custom-profile">
+  <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Debarpan Bachar">
+  <div class="profile-caption">
     Dept. of EEE, RUET<br>Rajshahi, Bangladesh
   </div>
 </div>
@@ -192,5 +192,37 @@ I completed my Higher Secondary Certificate (HSC) from **Notre Dame College, Dha
   a:hover {
     color: #b58900;
     text-decoration: none;
+  }
+  /* ডেস্কটপে ছবি ডানপাশে থাকবে */
+  .custom-profile {
+    float: right;
+    width: 32%;
+    min-width: 220px;
+    margin: 0 0 18px 24px;
+    text-align: center;
+  }
+  .custom-profile img {
+    width: 100%;
+    border-radius: 18px;
+    border: 3px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 14px 32px rgba(27, 67, 50, 0.18);
+  }
+  .profile-caption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    opacity: 0.85;
+  }
+
+  /* মোবাইলে ছবি উপরে মাঝখানে ও লেখা নিচে থাকবে */
+  @media (max-width: 768px) {
+    .custom-profile {
+      float: none !important;
+      width: 75% !important;
+      max-width: 260px;
+      margin: 0 auto 22px auto !important;
+    }
+    .clearfix {
+      padding: 20px 18px !important;
+    }
   }
 </style>
