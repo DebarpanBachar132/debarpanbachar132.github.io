@@ -1,34 +1,28 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Undergraduate Student, Dept. of EEE, <a href="https://www.ruet.ac.bd/">RUET</a>
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Dept. of EEE, RUET</p>
+    <p>Rajshahi, Bangladesh</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 5
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi! I am an undergraduate student in the **Department of Electrical and Electronic Engineering (EEE)** at **Rajshahi University of Engineering & Technology (RUET)** (Session 2023–24, CGPA: 3.82/4.00). My research and technical interests lie in **machine learning, embedded systems, robotics, and electronics**.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Recently, I developed a domain-informed, interpretable hybrid stacking ensemble framework for **transformer fault diagnosis using dissolved gas analysis (DGA)**, achieving 89.80% accuracy on the IEC TC 10 reference dataset. Beyond research, I am actively involved in student leadership as the **Secretary of the IEEE RUET Robotics and Automation Society Student Branch Chapter** and have built practical embedded and web projects.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I completed my Higher Secondary Certificate (HSC) from **Notre Dame College, Dhaka** with a GPA of 5.00/5.00. You can find my CV [here](https://drive.google.com/file/d/1V7lTApS23t10SGadVgJLHGsyQCSs4VFN/view).
