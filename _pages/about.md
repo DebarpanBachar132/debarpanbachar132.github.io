@@ -27,7 +27,7 @@ announcements:
   </div>
 </div>
 
-Hi! I am an undergraduate student in the **Department of Electrical and Electronic Engineering (EEE)** at **Rajshahi University of Engineering & Technology (RUET)** (Session 2023–24, CGPA: 3.82/4.00). My research and technical interests lie in **machine learning, embedded systems, robotics, and electronics**.
+Hi! I am an undergraduate student in the **Department of Electrical and Electronic Engineering (EEE)** at **Rajshahi University of Engineering & Technology (RUET)** (Session 2023–24, CGPA: 3.66/4.00). My research and technical interests lie in **machine learning, embedded systems, robotics, and electronics**.
 
 Recently, I developed a domain-informed, interpretable hybrid stacking ensemble framework for **transformer fault diagnosis using dissolved gas analysis (DGA)**, achieving 89.80% accuracy on the IEC TC 10 reference dataset. Beyond research, I am actively involved in student leadership as the **Secretary of the IEEE RUET Robotics and Automation Society Student Branch Chapter** and have built practical embedded and web projects.
 
