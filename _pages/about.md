@@ -1,10 +1,4 @@
 ---
-<div style="float: right; width: 32%; min-width: 220px; margin: 0 0 18px 24px; text-align: center;">
-  <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Debarpan Bachar" style="width: 100%; border-radius: 18px; border: 3px solid rgba(255, 255, 255, 0.9); box-shadow: 0 14px 32px rgba(27, 67, 50, 0.18);">
-  <div style="margin-top: 8px; font-size: 0.9rem; opacity: 0.85;">
-    Dept. of EEE, RUET<br>Rajshahi, Bangladesh
-  </div>
-</div>
 layout: about
 title: About
 permalink: /
@@ -26,6 +20,12 @@ announcements:
   scrollable: true
   limit: 5
 ---
+<div style="float: right; width: 32%; min-width: 220px; margin: 0 0 18px 24px; text-align: center;">
+  <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Debarpan Bachar" style="width: 100%; border-radius: 18px; border: 3px solid rgba(255, 255, 255, 0.9); box-shadow: 0 14px 32px rgba(27, 67, 50, 0.18);">
+  <div style="margin-top: 8px; font-size: 0.9rem; opacity: 0.85;">
+    Dept. of EEE, RUET<br>Rajshahi, Bangladesh
+  </div>
+</div>
 
 Hi! I am an undergraduate student in the **Department of Electrical and Electronic Engineering (EEE)** at **Rajshahi University of Engineering & Technology (RUET)** (Session 2023–24, CGPA: 3.82/4.00). My research and technical interests lie in **machine learning, embedded systems, robotics, and electronics**.
 
